@@ -9,7 +9,7 @@ import Leave from "./pages/Leave";
 import Payslips from "./pages/Payslips";
 import Settings from "./pages/Settings";
 import PrintPayslips from "./pages/PrintPayslips";
-import LoginForm from "./pages/LoginForm";
+import LoginForm from "./components/LoginForm";
 
 
 const App = () => {
