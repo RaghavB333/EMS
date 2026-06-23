@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import LoginLeft from "./LoginLeft";
 import { ArrowLeftIcon } from "lucide-react";
 
-const LoginForm = () => {
+const LoginForm = ({role,title,subtitle}) => {
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
       <LoginLeft />

@@ -1,6 +1,6 @@
 const LoginLeft = () => {
   return (
-    <div className="hiden md:flex w-1/2 bg-indigo-950 relative overflow-hidden border-r border-slate-200 text-white">
+    <div className="hidden md:flex w-1/2 bg-indigo-950 relative overflow-hidden border-r border-slate-200 text-white">
       <div className="absolute -top-30 -left-30 w-72 h-72 bg-indigo-500/20 rounded-full blur-3xl"></div>
       <div className="relativ z-10 flex flex-col justify-center items-start h-full w-full p-12 lg:p-20">
         <h1 className="text-4xl lg:text-5xl font-medium text-white mb-6 leading-tight tracking-tight">
